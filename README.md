@@ -3,7 +3,7 @@
 ## Setup Instructions
 
 1. Clone repo:
-   git clone https://github.com/yourusername/cv-project.git
+   git clone https://github.com/nikhilpathak16-code/cv-project.git
 
 2. Open folder:
    cd cv-project
